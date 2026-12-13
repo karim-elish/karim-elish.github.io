@@ -630,7 +630,26 @@ body {
   }
 }
 </style>
-</head>
+<style id="service-section-divider-fix">
+/* Clear, consistent separation between service subsections. */
+.service-group + .service-group {
+  margin-top: 1.35rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Keep the first subsection directly beneath each major section title. */
+.service-section-title + .service-group {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Journal reviewing stays as a single-column list. */
+.home-card .journal-review-list {
+  grid-template-columns: 1fr;
+}
+</style></head>
 <body>
 <nav>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" type="button">
@@ -812,7 +831,6 @@ body {
 <div class="service-section-title">
 <span>University &amp; Department Service — Florida Polytechnic University</span>
 </div>
-
 <div class="service-group">
 <h4>University Service</h4>
 <div class="service-entry">
@@ -882,70 +900,60 @@ body {
 <div class="service-date">2022</div>
 <div class="service-text">Member, Cybersecurity Engineering Program Committee.</div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2024–2025</div>
-  <div class="service-text">
+<div class="service-date">2024–2025</div>
+<div class="service-text">
     Member, Computer Science Department Evaluation Panel for Reappointment and Promotion.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2025</div>
-  <div class="service-text">
+<div class="service-date">2025</div>
+<div class="service-text">
     Member, Electrical and Computer Engineering Department Evaluation Panel for Reappointment and Promotion.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2024–2025</div>
-  <div class="service-text">
+<div class="service-date">2024–2025</div>
+<div class="service-text">
     Member, Physics Department Evaluation Panel for Reappointment and Promotion.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2024</div>
-  <div class="service-text">
+<div class="service-date">2024</div>
+<div class="service-text">
     Member, Data Science &amp; Business Analytics Department Evaluation Panel for Reappointment and Promotion.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2022–2025</div>
-  <div class="service-text">
+<div class="service-date">2022–2025</div>
+<div class="service-text">
     Member, Computer Science Faculty Search Committee.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2023–2024</div>
-  <div class="service-text">
+<div class="service-date">2023–2024</div>
+<div class="service-text">
     Member, Data Science &amp; Business Analytics Faculty Search Committee.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2023–2024</div>
-  <div class="service-text">
+<div class="service-date">2023–2024</div>
+<div class="service-text">
     Member, Cybersecurity Engineering Faculty Search Committee.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2023</div>
-  <div class="service-text">
+<div class="service-date">2023</div>
+<div class="service-text">
     Member, Electrical and Computer Engineering Faculty Search Committee.
   </div>
 </div>
-
 <div class="service-entry">
-  <div class="service-date">2017</div>
-  <div class="service-text">
+<div class="service-date">2017</div>
+<div class="service-text">
     Member, CS Instructor Search Committee.
   </div>
 </div>
-   
 <div class="service-entry">
 <div class="service-date">2022</div>
 <div class="service-text">Judge, Senior Capstone Projects Showcase.</div>
